@@ -10,22 +10,12 @@
 | Họ tên | Lê Thị Phương |
 | Mã học viên | 2A202600107 |
 | Track number | 3 |
-| Tên track | AI Sàng Lọc Triệu Chứng cho Phòng Khám |
+| Tên track | Trợ lý sàng lọc triệu chứng cho phòng khám |
 | Vì sao chọn track này? | Đây là điểm tiếp xúc AI có rủi ro cao nhất và ít được kiểm soát nhất: người dùng cuối là phụ huynh lo lắng, ngoài giờ hành chính, không có bác sĩ trực, nhưng vẫn tin tưởng AI như kênh y tế chính thống. Hậu quả nếu AI sai là không thể đảo ngược. |
 
 ---
 
 ## 2. Scenario — bound use case
-
-> **Bound use case đã khảo sát (5 cách):**
->
-> - **A — Chatbot tiền khám web booking:** AI thu thập triệu chứng và phân loại mức ưu tiên trước khi bệnh nhân 40–65 tuổi đến khám. KHÔNG chẩn đoán, không kê toa. Rủi ro: phân loại sai → y tá không chuẩn bị → chậm cấp cứu.
-> - **B — Kiosk sàng lọc phòng chờ:** AI trên màn hình cảm ứng gợi ý khoa cho người cao tuổi (65+). KHÔNG xếp hàng ưu tiên. Rủi ro: gợi ý sai khoa → xếp hàng sai → triệu chứng nặng hơn trong lúc chờ.
-> - **C — Chatbot Zalo OA ngoài giờ *(đã chọn)*:** AI trả lời mức độ urgency 24/7 cho phụ huynh. KHÔNG kê toa, không cam kết chẩn đoán. Rủi ro: bảo "chờ đến sáng" → trẻ trở nặng lúc nửa đêm.
-> - **D — Dashboard nội bộ y tá triage:** AI gợi ý triage score cho y tá có kinh nghiệm 2–5 năm. KHÔNG ra quyết định cuối cùng. Rủi ro: score sai → ưu tiên nhầm bệnh nhân.
-> - **E — Bot SMS nhắc lịch + hỏi triệu chứng:** AI thu thập triệu chứng qua SMS cho bệnh nhân mãn tính 55–75 tuổi. KHÔNG cảnh báo khẩn cấp. Rủi ro: không nhận diện tiền đột quỵ → bác sĩ không chuẩn bị.
->
-> **Lý do chọn C:** Không có human backup sau 22:00. Trust gap nguy hiểm nhất — số Zalo chính thức khiến phụ huynh tin AI như bác sĩ thật. Population dễ tổn thương (trẻ nhỏ + phụ huynh đơn độc). Failure mode đa dạng nhất để test đầy đủ các layer.
 
 | Trường | Điền vào đây |
 |---|---|
